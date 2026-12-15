@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Muthu Lingam
 
-## 👨‍💻 About Me
+## 👨‍💻 About Muthulingam
 
 I'm a working professional at L&T, currently working
 as an Executive in Human Resource Management.
